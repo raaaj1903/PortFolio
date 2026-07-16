@@ -6,7 +6,7 @@ export const portfolioData = {
     tagline: "Turning Data into Intelligent Decisions.",
     bio: "I'm Raj Jaiswal, a Computer Science graduate focused on Data Analytics, Machine Learning, Python, SQL, Power BI, and AI. I build data-driven solutions that transform raw information into meaningful, actionable insights.",
     location: "India",
-    email: "raj.jaiswal.dev@gmail.com",
+    email: "rajj97568@gmail.com",
     resumeUrl: "#", // Add link to PDF resume
     socials: {
       email: "mailto:raj.jaiswal.dev@gmail.com",
